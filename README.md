@@ -38,7 +38,7 @@ market_news_analyzer_using_LLM/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/market-news-analyzer-using-llm.git
+git clone https://github.com/Rajeev-2024/market-news-analyzer-using-llm.git
 cd market-news-analyzer-using-llm
 ```
 
